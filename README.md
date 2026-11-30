@@ -68,6 +68,8 @@ Agentra/
 
 ## Getting started
 
+**Prerequisite:** Python 3.11 or newer.
+
 ### 1. Clone the repository
 
 ```bash
@@ -119,6 +121,12 @@ Place the PDFs you are authorized to use inside `data/`. Agentra's RAG workflow 
 
 ```bash
 python app.py
+```
+
+Run the automated tests with:
+
+```bash
+pytest -q
 ```
 
 ## Example requests
